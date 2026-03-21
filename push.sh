@@ -5,4 +5,4 @@ git add .
 git commit -m "$probname"
 git push origin main
 
-echo "Bingo! Have a good rest now!"
+echo "Bingo! Have a good rest!"

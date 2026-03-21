@@ -7,6 +7,7 @@ public:
         int ans = 0, n = s.size();
         unordered_map<char, int> pos;
         int left = 0;
+        
         for(int right = 0; right < n; right++){
             char c = s[right];
             pos[c]++;
